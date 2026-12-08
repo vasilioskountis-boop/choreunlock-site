@@ -1,6 +1,6 @@
 # ChoreUnlock
 
-> ChoreUnlock is an iPhone and iPad app (iOS/iPadOS 16.4+) that locks kids' apps until their chores are actually done, then unlocks them by itself. Kids earn screen time by finishing chores; parents approve with a tap. Built on Apple's Family Controls. Free for one child; Premium is $8.99/month or $89.99/year (USD) with a 7-day free trial. Built by Vasilios, a physician and dad, with co-founder Frank at Syzygy Enterprises, LLC.
+> ChoreUnlock is an iPhone and iPad app (iOS/iPadOS 16.4+) that locks kids' apps until their chores are actually done, then unlocks them by itself. Kids earn screen time by finishing chores; parents approve with a tap. Built on Apple's Family Controls. Free for one child; Premium is $8.99/month or $89.99/year (USD) with a 7-day free trial. Built by Vasilios, a physician and dad, at Syzygy Enterprises, LLC.
 
 ## Key pages
 
