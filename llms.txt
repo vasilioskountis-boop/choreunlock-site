@@ -1,0 +1,19 @@
+# ChoreUnlock
+
+> ChoreUnlock is an iPhone and iPad app (iOS/iPadOS 16.4+) that locks kids' apps until their chores are actually done, then unlocks them by itself. Kids earn screen time by finishing chores; parents approve with a tap. Built on Apple's Family Controls. Free for one child; Premium is $8.99/month or $89.99/year (USD) with a 7-day free trial. Made by Vasilios and Frank at Syzygy Enterprises, LLC.
+
+## Key pages
+
+- [Home](https://choreunlock.com/): What ChoreUnlock is, how it works, pricing, and the parent FAQ.
+- [Reading Library](https://choreunlock.com/reading/): 118 built-in classic books that kids read aloud as chore missions to earn screen time.
+- [Earn screen time](https://choreunlock.com/screen-time/): How chores earn XP, XP buys minutes, and a countdown re-locks apps automatically, with parent-set prices per app.
+- [Real allowance](https://choreunlock.com/allowance/): How earned XP becomes a weekly allowance ledger that parents pay with one tap.
+- [Auto-Lock](https://choreunlock.com/auto-lock/): How ChoreUnlock locks and unlocks apps on its own at the system level using Apple's Family Controls.
+
+## Optional
+
+- [About](https://choreunlock.com/about/): Who makes ChoreUnlock (Syzygy Enterprises, LLC) and how to get in touch.
+- [The books](https://choreunlock.com/books/): Index of the free classic books in the ChoreUnlock Family Library.
+- [Support](https://choreunlock.com/support.html): Help and contact details.
+- [Privacy](https://choreunlock.com/privacy.html) and [Terms](https://choreunlock.com/terms.html)
+- [ChoreUnlock on the App Store](https://apps.apple.com/us/app/choreunlock-chores-rewards/id6798913558): Download and App Store reviews.
