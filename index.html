@@ -324,6 +324,32 @@
     .shots-track{padding:8px 10px 20px}
     .shot{flex:0 0 84vw}
   }
+
+  /* APP STORE RATING STRIP + TESTIMONIALS */
+  .rate-strip{display:inline-flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:8px 16px;font-size:14px;font-weight:800;color:var(--ink);box-shadow:0 6px 18px rgba(17,24,39,.06);transition:transform .12s ease,box-shadow .12s ease}
+  .rate-strip:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(17,24,39,.1)}
+  .rate-strip .rs-stars{color:var(--amber);letter-spacing:1px;font-size:16px}
+  .rate-strip .rs-sep{color:#9CA3AF;font-weight:700}
+  .rate-strip .rs-meta{color:var(--muted);font-weight:700}
+  .rate-wrap{text-align:center;margin-top:-14px;margin-bottom:6px}
+  .hero-sub2{font-size:17px;line-height:1.55;color:#374151;font-weight:600;max-width:520px;margin:-8px 0 22px}
+  @media(max-width:860px){.hero-sub2{margin-left:auto;margin-right:auto}.rate-strip{justify-content:center}}
+  .tw{background:var(--bg-soft)}
+  .tw-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:34px}
+  .tw-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px 26px;box-shadow:0 8px 24px rgba(17,24,39,.06);display:flex;flex-direction:column;gap:12px;margin:0}
+  .tw-card.feat{grid-column:1 / -1;border-color:#C7D2FE;box-shadow:0 14px 34px rgba(55,48,163,.12)}
+  .tw-stars{color:var(--amber);font-size:18px;letter-spacing:2px}
+  .tw-card blockquote{margin:0;color:#374151;font-size:15.5px;line-height:1.65}
+  .tw-card blockquote p{margin:0 0 10px}
+  .tw-card blockquote p:last-child{margin-bottom:0}
+  .tw-card .tw-title{font-weight:900;color:#0D1B3D;font-size:18px;letter-spacing:-.2px}
+  .tw-card.feat blockquote{column-count:2;column-gap:36px}
+  .tw-card.feat blockquote .tw-title{column-span:all}
+  .tw-card figcaption{margin-top:auto;font-size:13.5px;color:var(--muted)}
+  .tw-card figcaption b{color:var(--ink)}
+  .tw-foot{text-align:center;margin-top:26px;font-size:14.5px;font-weight:700}
+  .tw-foot a{color:var(--indigo);text-decoration:underline}
+  @media(max-width:860px){.tw-grid{grid-template-columns:1fr}.tw-card.feat blockquote{column-count:1}}
 </style>
 <!-- Meta Pixel Code --><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '1955028289242444'); fbq('track', 'PageView');</script><noscript> <img height="1" width="1" src="https://www.facebook.com/tr?id=1955028289242444&ev=PageView&noscript=1"/></noscript><!-- End Meta Pixel Code -->
 </head>
@@ -373,6 +399,7 @@
         <span class="sr-only" style="position:absolute;left:-9999px">Imagine being proud at 8pm, instead of exhausted.</span>
         <span class="sub-second" style="font-weight:700;color:#3730A3">Tonight it’s possible. Tomorrow it’s normal.</span>
       </p>
+      <p class="hero-sub2">ChoreUnlock locks your kids’ apps until their chores are actually done &mdash; then unlocks them by itself.</p>
       <div class="cta-row">
         <a class="btn-store" href="https://apps.apple.com/app/id6798913558" aria-label="Download ChoreUnlock on the App Store">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
@@ -380,6 +407,7 @@
         </a>
         <a class="btn ghost" href="#how">See how it works</a>
       </div>
+      <div><a class="rate-strip" href="https://apps.apple.com/us/app/choreunlock-chores-rewards/id6798913558" target="_blank" rel="noopener" aria-label="ChoreUnlock is rated 5.0 out of 5 on the App Store, 9 ratings"><span class="rs-stars" aria-hidden="true">★★★★★</span><span>5.0 on the App Store</span><span class="rs-sep" aria-hidden="true">·</span><span class="rs-meta">9 ratings · iPhone &amp; iPad</span></a></div>
       <p style="margin:16px 0 0">
         <span style="display:inline-block;background:linear-gradient(135deg,#1E3A8A,#172554);color:#fff;border-radius:14px;padding:11px 18px;font-size:13px;font-weight:900;line-height:1.55;box-shadow:0 8px 22px rgba(30,58,138,.35)"> Built on Apple’s Family Controls<br><span style="color:#93C5FD;font-weight:700">Deep-access technology Apple grants to only a select few apps.</span></span>
       </p>
@@ -566,6 +594,7 @@
     <p class="kicker">Pricing</p>
     <h2>Get your life back: $8.99 a month.<br>Produce responsible kids: Free.</h2>
     <p class="lead">Try every Premium feature free for 7 days. Cancel from the App Store in ten seconds — no email, no maze.</p>
+    <div class="rate-wrap"><a class="rate-strip" href="https://apps.apple.com/us/app/choreunlock-chores-rewards/id6798913558" target="_blank" rel="noopener" aria-label="ChoreUnlock is rated 5.0 out of 5 on the App Store, 9 ratings"><span class="rs-stars" aria-hidden="true">★★★★★</span><span>5.0 on the App Store</span><span class="rs-sep" aria-hidden="true">·</span><span class="rs-meta">9 ratings · iPhone &amp; iPad</span></a></div>
     <div class="price">
       <div class="plan">
         <h3>Free</h3>
@@ -656,6 +685,20 @@
       </div>
     </div>
     <p class="lead" style="text-align:center;margin-top:26px"><b>The nagging ends. The peace is yours. The habits are theirs.</b></p>
+  </div>
+</section>
+
+<section class="tw" id="reviews">
+  <div class="wrap">
+    <p class="kicker">Parents say</p>
+    <h2>Real parents. Real App Store reviews.</h2>
+    <p class="lead" style="margin-bottom:0">Unedited, straight from the App Store.</p>
+    <div class="tw-grid">
+      <figure class="tw-card feat"><div class="tw-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p class="tw-title">The screen-time fights finally stopped.</p><p>We were stuck in the same cycle every day — constant reminders about chores, then arguing about the iPad or phone. ChoreUnlock flipped it.</p><p>You set the chores (or just talk to the voice assistant Mak and it creates them), the kids take a photo as proof, and the AI checks it so there’s no more “I did it, I promise.” Their apps stay locked until the work is actually done, then unlock on their own. It uses Apple’s Screen Time, so it actually works.</p><p>My kids now treat screen time like something they earn instead of something they’re owed. The real-rewards feature is great too — they watch their weekly allowance add up and we can pay them with one tap. We’ve even started using the reading missions with the free classic books; they read a chapter out loud and the app verifies it.</p><p>Less nagging, fewer arguments, and the kids are actually building better habits. If you’re a parent who’s tired of being the screen-time police, this is worth trying.</p></blockquote><figcaption><b>Dabiggreek</b> · App Store review · Oct 2026</figcaption></figure>
+      <figure class="tw-card"><div class="tw-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p class="tw-title">Amazing app</p><p>I used this with my 2 kids and it leaves me free to do other things instead of making sure they are not on their iPads. I wish I found this sooner. The rewards features work seamlessly. I can't say enough good things about it.</p></blockquote><figcaption><b>Nockandnick</b> · App Store review · Oct 2026</figcaption></figure>
+      <figure class="tw-card"><div class="tw-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote><p class="tw-title">Fantastic</p><p>Great app. Gets the kids motivated, even to read a book. 👍🏻</p></blockquote><figcaption><b>franniemags</b> · App Store review · Oct 2026</figcaption></figure>
+    </div>
+    <p class="tw-foot"><a href="https://apps.apple.com/us/app/choreunlock-chores-rewards/id6798913558" target="_blank" rel="noopener">Read all reviews on the App Store →</a></p>
   </div>
 </section>
 
