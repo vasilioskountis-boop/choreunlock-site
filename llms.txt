@@ -5,7 +5,7 @@
 ## Key pages
 
 - [Home](https://choreunlock.com/): What ChoreUnlock is, how it works, pricing, and the parent FAQ.
-- [Reading Library](https://choreunlock.com/reading/): 118 built-in classic books that kids read aloud as chore missions to earn screen time.
+- [Reading Library](https://choreunlock.com/reading/): 96 built-in classic books (plus an optional Faith shelf of 22 sacred texts) that kids read aloud as chore missions to earn screen time.
 - [Earn screen time](https://choreunlock.com/screen-time/): How chores earn XP, XP buys minutes, and a countdown re-locks apps automatically, with parent-set prices per app.
 - [Real allowance](https://choreunlock.com/allowance/): How earned XP becomes a weekly allowance ledger that parents pay with one tap.
 - [Auto-Lock](https://choreunlock.com/auto-lock/): How ChoreUnlock locks and unlocks apps on its own at the system level using Apple's Family Controls.
