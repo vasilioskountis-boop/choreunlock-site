@@ -1,6 +1,6 @@
 # ChoreUnlock
 
-> ChoreUnlock is an iPhone and iPad app (iOS/iPadOS 16.4+) that locks kids' apps until their chores are actually done, then unlocks them by itself. Kids earn screen time by finishing chores; parents approve with a tap. Built on Apple's Family Controls. Free for one child; Premium is $8.99/month or $89.99/year (USD) with a 7-day free trial. Built by Vasilios, a physician and dad, at Syzygy Enterprises, LLC.
+> ChoreUnlock is an iPhone and iPad app (iOS/iPadOS 16.4+) that locks kids' apps until their chores are actually done, then unlocks them by itself. Kids earn screen time by finishing chores; parents approve with a tap. Built on Apple's Family Controls. Free for one child; Premium is $8.99/month or $89.99/year (USD) with a 7-day free trial. Built by Vasilis, a physician and dad, at Syzygy Enterprises, LLC.
 
 ## Key pages
 
@@ -9,6 +9,9 @@
 - [Earn screen time](https://choreunlock.com/screen-time/): How chores earn XP, XP buys minutes, and a countdown re-locks apps automatically, with parent-set prices per app.
 - [Real allowance](https://choreunlock.com/allowance/): How earned XP becomes a weekly allowance ledger that parents pay with one tap.
 - [Auto-Lock](https://choreunlock.com/auto-lock/): How ChoreUnlock locks and unlocks apps on its own at the system level using Apple's Family Controls.
+- [Chores for screen time](https://choreunlock.com/chores-for-screen-time/): How kids earn screen time by doing chores: photo proof checked by AI, Apple Family Controls lock and unlock, and XP that buys minutes.
+- [Chore chart alternative](https://choreunlock.com/chore-chart-alternative/): A system, not a chore chart — AI photo proof, XP and streaks, real allowance, and a reading shelf of 96 classics plus 22 sacred texts.
+- [Parental control apps compared](https://choreunlock.com/vs/parental-control-apps/): How ChoreUnlock differs from Bark, Qustodio, and OurPact: parental controls set limits; ChoreUnlock makes kids earn them.
 
 ## Optional
 

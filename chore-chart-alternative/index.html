@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chore Chart Alternative — Chore Chart App for Kids | ChoreUnlock</title>
+<meta name="description" content="A chore chart alternative for kids: AI photo proof, XP and streaks, real allowance, and a reading shelf of 96 classics plus 22 sacred texts. A system, not a chore chart." />
+<link rel="canonical" href="https://choreunlock.com/chore-chart-alternative/" />
+<meta property="og:title" content="A system, not a chore chart." />
+<meta property="og:description" content="ChoreUnlock is a chore chart app for kids that checks the work, locks the apps, pays XP and allowance, and includes a reading shelf." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://choreunlock.com/chore-chart-alternative/" />
+<meta property="og:image" content="https://choreunlock.com/og-screentime.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="A system, not a chore chart." />
+<meta name="twitter:description" content="AI photo proof, XP and streaks, allowance, and 96 classics plus 22 sacred texts." />
+<meta name="twitter:image" content="https://choreunlock.com/og-screentime.jpg" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Crect width='1024' height='1024' rx='230' fill='%232563EB'/%3E%3Ccircle cx='512' cy='399' r='184' fill='white'/%3E%3Cpath d='M425 491 L599 491 L666 819 L358 819 Z' fill='white'/%3E%3C/svg%3E" />
+<style>
+  :root{
+    --indigo:#3730A3; --indigo-deep:#2A2580; --amber:#F59E0B; --amber-soft:#FEF3C7;
+    --ink:#111827; --muted:#6B7280; --line:#E5E7EB; --bg:#FFFFFF; --bg-soft:#F5F4FB;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .btn{display:inline-block;background:var(--indigo);color:#fff;font-weight:800;padding:14px 26px;border-radius:14px;font-size:16px;transition:transform .12s ease,box-shadow .12s ease;box-shadow:0 8px 24px rgba(55,48,163,.25)}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 12px 30px rgba(55,48,163,.32)}
+  .btn.ghost{background:#fff;color:var(--indigo);border:1.5px solid var(--line);box-shadow:none}
+  .pill{display:inline-block;background:var(--amber-soft);color:#92400E;font-weight:800;font-size:12.5px;letter-spacing:.4px;padding:6px 12px;border-radius:999px;text-transform:uppercase}
+  .btn-store{display:inline-flex;align-items:center;gap:11px;background:#111;color:#fff;border-radius:14px;padding:11px 22px;box-shadow:0 8px 24px rgba(17,24,39,.3);transition:transform .12s ease,box-shadow .12s ease}
+  .btn-store:hover{transform:translateY(-1px);box-shadow:0 12px 30px rgba(17,24,39,.38)}
+  .btn-store svg{width:26px;height:26px;flex:none}
+  .btn-store .bs-txt{display:flex;flex-direction:column;line-height:1.15;text-align:left}
+  .btn-store .bs-small{font-size:11px;font-weight:700;opacity:.85;letter-spacing:.2px}
+  .btn-store .bs-big{font-size:18px;font-weight:900;letter-spacing:.2px}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;letter-spacing:-.3px}
+  .logo{width:34px;height:34px;border-radius:9px;overflow:hidden;display:block}
+  .nav-links{display:flex;align-items:center;gap:26px}
+  .nav-links a{font-weight:800;color:#111;font-size:15px}
+  .nav-links a:hover{color:#111;opacity:.7}
+  .btn-pop{background:var(--amber);color:#111;font-weight:900;letter-spacing:.3px;border:2.5px solid #111;box-shadow:4px 4px 0 #111;transition:transform .1s ease,box-shadow .1s ease;animation:popGlow 1.9s ease-in-out infinite}
+  .btn-pop:hover{color:#111;transform:translate(4px,4px);box-shadow:0 0 0 #111}
+  @keyframes popGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(245,158,11,0))}50%{filter:drop-shadow(0 0 9px rgba(245,158,11,.8))}}
+  @media(prefers-reduced-motion:reduce){.btn-pop{animation:none}}
+  @media(max-width:720px){.nav-links a:not(.btn){display:none}}
+
+  .hero{background:radial-gradient(900px 720px at 88% -18%,rgba(245,158,11,.26) 0%,rgba(245,158,11,.07) 36%,rgba(245,158,11,0) 62%),radial-gradient(1200px 500px at 78% -10%,#EEF2FF 0%,#fff 60%);padding:70px 0 50px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  .sub{font-size:19px;color:#374151;margin:20px 0 28px;max-width:540px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .cta-note{font-size:13.5px;color:var(--muted);margin-top:12px;font-weight:700}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;text-align:center}.sub{margin-left:auto;margin-right:auto}.cta-row{justify-content:center}}
+
+  h1.ransom-h1{display:flex;flex-direction:column;gap:10px;align-items:flex-start;letter-spacing:0}
+  .ransom{display:flex;flex-wrap:wrap;gap:9px}
+  .cut{display:inline-block;font-weight:900;padding:4px 15px;border-radius:6px;line-height:1.06;font-size:clamp(28px,5vw,50px);letter-spacing:-1px;box-shadow:3px 4px 0 rgba(17,24,39,.18)}
+  .c-indigo{background:var(--indigo);color:#fff;transform:rotate(-2deg)}
+  .c-amber{background:var(--amber);color:#3b2600;transform:rotate(2deg)}
+  .c-white{background:#fff;color:var(--indigo);border:3px solid var(--indigo);transform:rotate(1.5deg)}
+  @media(max-width:860px){h1.ransom-h1{align-items:center}.ransom{justify-content:center}}
+
+  .chart-stage{display:flex;justify-content:center}
+  .chart{width:min(340px,88vw);background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px;box-shadow:0 20px 48px rgba(17,24,39,.14);transform:rotate(-1.5deg)}
+  .chart .ch{font-weight:900;font-size:15px;margin-bottom:4px}
+  .chart .cs{color:var(--muted);font-size:13px;font-weight:700;margin-bottom:14px}
+  .chart .row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-top:1px solid var(--line);font-size:14px;font-weight:700;color:#374151}
+  .chart .ok{color:#16A34A;font-weight:900}
+  .chart .wait{color:#B45309;font-weight:800;font-size:12px;background:var(--amber-soft);padding:3px 8px;border-radius:999px}
+  .chart .xp{margin-top:14px;background:var(--indigo);color:#fff;border-radius:13px;padding:12px;text-align:center;font-weight:900}
+
+  section{padding:64px 0}
+  .kicker{color:var(--indigo);font-weight:800;letter-spacing:.6px;text-transform:uppercase;font-size:13px;text-align:center}
+  h2{font-size:36px;font-weight:900;letter-spacing:-.8px;text-align:center;margin:8px auto 10px;max-width:760px}
+  .lead{text-align:center;color:var(--muted);font-size:17.5px;max-width:680px;margin:0 auto 40px}
+  @media(max-width:600px){h2{font-size:28px}}
+
+  .feat{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+  .card{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
+  .card .ic{font-size:28px}
+  .card h3{font-size:18px;font-weight:800;margin:12px 0 6px}
+  .card p{color:var(--muted);font-size:14.5px}
+  .card a{color:var(--indigo);font-weight:800}
+  @media(max-width:820px){.feat{grid-template-columns:1fr}}
+
+  .proof{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+  @media(max-width:820px){.proof{grid-template-columns:1fr}}
+  .proof h2{text-align:left;margin-left:0}
+  .proof .lead{text-align:left;margin-left:0}
+  @media(max-width:820px){.proof h2,.proof .lead{text-align:center;margin-left:auto}}
+  .proof-list{list-style:none;margin:18px 0 0;padding:0}
+  .proof-list li{display:flex;gap:10px;padding:8px 0;font-size:15px;line-height:1.55;color:#374151}
+  .proof-list .m{color:#16A34A;font-weight:900;flex:none}
+
+  .related{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:8px}
+  .related a{display:inline-flex;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font-weight:800;font-size:14px;color:var(--indigo)}
+
+  .faq-list{max-width:760px;margin:34px auto 0;text-align:left}
+  .faq-list details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;box-shadow:0 6px 20px rgba(17,24,39,.05)}
+  .faq-list summary{list-style:none;cursor:pointer;padding:18px 22px;font-weight:800;font-size:17px;color:#0D1B3D;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  .faq-list summary::-webkit-details-marker{display:none}
+  .faq-list summary::after{content:'+';font-size:26px;font-weight:700;color:var(--indigo);line-height:1}
+  .faq-list details[open] summary::after{content:'\2013'}
+  .faq-list .fa{padding:0 22px 20px;color:#55627A;font-size:15.5px;line-height:1.6}
+  .faq-list .fa a{color:var(--indigo);font-weight:700}
+
+  footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:14px}
+  .foot-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  .foot-links{display:flex;gap:22px;flex-wrap:wrap}
+  .foot-links a:hover{color:var(--ink)}
+</style>
+<!-- Meta Pixel Code --><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '1955028289242444'); fbq('track', 'PageView');</script><noscript> <img height="1" width="1" src="https://www.facebook.com/tr?id=1955028289242444&ev=PageView&noscript=1"/></noscript><!-- End Meta Pixel Code -->
+<!-- HeyCatch analytics -->
+<script type="module">
+  import { analytics } from 'https://esm.sh/@heycatch/sdk@0.8.6';
+  analytics.init({
+    projectKey: 'hck_pk_XJ1NCQcScLmeKcV20OR_03i6pJtmhoFy',
+    site: 'landing',
+    requestBatching: false,
+    install: { framework: 'web', agent: 'other' },
+  });
+</script>
+<!-- End HeyCatch analytics -->
+<style id="tap44">
+@media(max-width:760px){
+  a.brand,.nav a.brand,.foot-links a,footer a,.flinks a,.contact a,.crumb a,a.chip,.rate-strip,.soundcue,.f-links a,.tw-foot a,a.btn,.cta,.related a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+  a.brand img,.brand img{flex:none}
+  .foot-links{gap:0 22px}
+  a[href^="mailto:"]{padding:12px 0;margin:-12px 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Chore chart alternative",
+  "url": "https://choreunlock.com/chore-chart-alternative/",
+  "description": "A system, not a chore chart. AI photo proof, XP and streaks, allowance, and a reading shelf of 96 classics plus 22 sacred texts.",
+  "isPartOf": {"@type": "WebSite", "name": "ChoreUnlock", "url": "https://choreunlock.com/"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "ChoreUnlock", "item": "https://choreunlock.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Chore chart alternative", "item": "https://choreunlock.com/chore-chart-alternative/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is ChoreUnlock a chore chart app for kids?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It can replace a paper chore chart, and it does more than list tasks. Kids prove the work, earn XP and streaks, and the apps stay locked until chores are done."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How is this different from a sticker chart?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A sticker chart records that a child said the chore was done. ChoreUnlock can require photo proof, check that proof with AI if you opt in, and hold screen time until the work is approved."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it include allowance?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, on Premium. Real Rewards turns the week's chores into a ledger your child can read, and you pay it with one tap, your way. ChoreUnlock never holds the money."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is on the reading shelf?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The Reading Library includes 96 classics plus 22 sacred texts on an optional Faith shelf. Kids can read a chapter as a mission and earn screen time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do XP and streaks replace the lock?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. XP, levels, and streaks keep kids motivated. The lock still holds the apps until the chores are done, then unlocks them."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div style="background:linear-gradient(90deg,#312A8E,#3730A3 50%,#312A8E);text-align:center;padding:10px 14px">
+  <span style="color:#C7D2FE;font-size:13.5px;font-weight:800;letter-spacing:.3px"><span style="color:#FFC94D">A system, not a chore chart.</span> Proof, XP, allowance, and a reading shelf.</span>
+</div>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img class="logo" src="/appicon.png" alt="ChoreUnlock app icon" width="34" height="34"> ChoreUnlock</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="#inside">What’s inside</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-pop" href="https://apps.apple.com/app/id6798913558">Download free</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="ransom-h1">
+        <span class="ransom"><span class="cut c-indigo">A SYSTEM,</span></span>
+        <span class="ransom"><span class="cut c-amber">NOT A</span><span class="cut c-white">CHORE CHART.</span></span>
+      </h1>
+      <p class="sub">Looking for a chore chart alternative, or a chore chart app for kids that actually follows through? ChoreUnlock checks the work, locks the apps until chores are done, and pays out XP, streaks, allowance, and reading time.</p>
+      <div class="cta-row">
+        <a class="btn-store" href="https://apps.apple.com/app/id6798913558" aria-label="Download ChoreUnlock on the App Store">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span class="bs-txt"><span class="bs-small">Download on the</span><span class="bs-big">App Store</span></span>
+        </a>
+        <a class="btn ghost" href="#inside">See what’s inside</a>
+      </div>
+      <p class="cta-note" style="line-height:2">✓ AI photo proof<br>✓ XP, streaks, and real allowance<br>✓ 96 classics plus 22 sacred texts</p>
+    </div>
+    <div class="chart-stage" aria-hidden="true">
+      <div class="chart">
+        <div class="ch">Niki · today</div>
+        <div class="cs">Missions, not stickers</div>
+        <div class="row"><span>🛏 Make the bed</span><span class="ok">✓ Photo checked</span></div>
+        <div class="row"><span>📖 Read a chapter</span><span class="ok">✓ Read aloud</span></div>
+        <div class="row"><span>🧹 Tidy the playroom</span><span class="wait">TO DO</span></div>
+        <div class="xp">⚡ 80 XP · 4-day streak</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="inside" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">What a chart cannot do</p>
+    <h2>Four parts of the system.</h2>
+    <p class="lead">A chore chart app for kids can list the jobs. ChoreUnlock also checks the work, keeps score, pays allowance, and puts real books on the shelf.</p>
+    <div class="feat">
+      <div class="card">
+        <div class="ic">📸</div>
+        <h3>AI photo proof</h3>
+        <p>Kids snap a photo of the finished chore. If you opt in, AI checks the picture so a sticker is not the only evidence. You can still approve from your phone.</p>
+      </div>
+      <div class="card">
+        <div class="ic">⭐</div>
+        <h3>XP and streaks</h3>
+        <p>Every approved mission earns XP. Kids level up and keep streaks going. On Premium, XP also buys screen-time minutes. See <a href="/screen-time/">earn screen time</a>.</p>
+      </div>
+      <div class="card">
+        <div class="ic">💵</div>
+        <h3>Real allowance</h3>
+        <p>On Premium, the week prints onto a ledger your child can read, and you pay it with one tap, your way. ChoreUnlock keeps the books and never holds the money. See <a href="/allowance/">allowance</a>.</p>
+      </div>
+      <div class="card">
+        <div class="ic">📚</div>
+        <h3>Reading shelf</h3>
+        <p>The library includes 96 classics plus 22 sacred texts on an optional Faith shelf. A chapter can be the mission that earns screen time. See the <a href="/reading/">Reading Library</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-soft)">
+  <div class="wrap proof">
+    <div>
+      <span class="pill">A system, not a chore chart.</span>
+      <h2>The chart ends when the sticker goes on.</h2>
+      <p class="lead">The system keeps going: proof, approval, unlock, XP, and tomorrow’s lock. That is the difference between a list on the fridge and a routine that runs.</p>
+      <ul class="proof-list">
+        <li><span class="m">✓</span><span><b>The work has to be shown.</b> Photo proof, and AI if you want it, replaces “I already did it.”</span></li>
+        <li><span class="m">✓</span><span><b>The apps wait.</b> Screen time stays locked until the chores are done. Read <a href="/auto-lock/">Auto-Lock</a>.</span></li>
+        <li><span class="m">✓</span><span><b>Progress is visible.</b> XP, levels, and streaks give kids a reason to come back tomorrow.</span></li>
+        <li><span class="m">✓</span><span><b>Rewards can be real.</b> Allowance and a reading shelf sit next to the daily missions.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="ic">🔒</div>
+      <h3>The lock is part of the chart</h3>
+      <p>A paper chart cannot hold the iPad. ChoreUnlock uses Apple Family Controls so the apps stay shielded until the chores are approved, then unlock. That is why it works as a chore chart alternative, not only a prettier list.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">Keep exploring</p>
+    <h2>See the rest of ChoreUnlock</h2>
+    <p class="lead">Start from the homepage, then read how screen time is earned and how the lock runs itself.</p>
+    <div class="related">
+      <a href="/">ChoreUnlock home</a>
+      <a href="/screen-time/">Earn screen time</a>
+      <a href="/auto-lock/">Auto-Lock</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--bg-soft)">
+  <div class="wrap">
+    <p class="kicker">FAQ</p>
+    <h2>Questions parents ask</h2>
+    <div class="faq-list">
+      <details open>
+        <summary>Is ChoreUnlock a chore chart app for kids?</summary>
+        <div class="fa">It can replace a paper chore chart, and it does more than list tasks. Kids prove the work, earn XP and streaks, and the apps stay locked until chores are done.</div>
+      </details>
+      <details>
+        <summary>How is this different from a sticker chart?</summary>
+        <div class="fa">A sticker chart records that a child said the chore was done. ChoreUnlock can require photo proof, check that proof with AI if you opt in, and hold screen time until the work is approved.</div>
+      </details>
+      <details>
+        <summary>Does it include allowance?</summary>
+        <div class="fa">Yes, on Premium. Real Rewards turns the week's chores into a ledger your child can read, and you pay it with one tap, your way. ChoreUnlock never holds the money. See <a href="/allowance/">allowance</a>.</div>
+      </details>
+      <details>
+        <summary>What is on the reading shelf?</summary>
+        <div class="fa">The Reading Library includes 96 classics plus 22 sacred texts on an optional Faith shelf. Kids can read a chapter as a mission and earn screen time. See the <a href="/reading/">Reading Library</a>.</div>
+      </details>
+      <details>
+        <summary>Do XP and streaks replace the lock?</summary>
+        <div class="fa">No. XP, levels, and streaks keep kids motivated. The lock still holds the apps until the chores are done, then unlocks them. See <a href="/auto-lock/">Auto-Lock</a> and the <a href="/">homepage</a>.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section style="background:#3730A3;padding:44px 0">
+  <div class="wrap" style="text-align:center">
+    <p style="color:#fff;font-weight:900;font-size:clamp(21px,3.4vw,30px);letter-spacing:-.3px;margin:0 0 6px">Retire the sticker chart.</p>
+    <p style="color:#C7D2FE;font-size:15px;margin:0 0 16px">Set the missions tonight. Tomorrow the system runs.</p>
+    <a class="btn-store" href="https://apps.apple.com/app/id6798913558" aria-label="Download ChoreUnlock on the App Store">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+      <span class="bs-txt"><span class="bs-small">Download on the</span><span class="bs-big">App Store</span></span>
+    </a>
+    <p style="color:#C7D2FE;font-size:13.5px;margin-top:12px">Free for one child · every Premium feature free for 7 days · cancel in seconds</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="brand"><img class="logo" src="/appicon.png" alt="ChoreUnlock app icon" width="34" height="34"> ChoreUnlock</div>
+    <div class="foot-links">
+      <a href="/">Home</a>
+      <a href="/books/">The books</a>
+      <a href="/reading/">Reading Library</a>
+      <a href="/screen-time/">Earn screen time</a>
+      <a href="/allowance/">Allowance</a>
+      <a href="/auto-lock/">Auto-Lock</a>
+      <a href="https://choreunlock.com/privacy.html">Privacy</a>
+      <a href="https://choreunlock.com/terms.html">Terms</a>
+      <a href="https://choreunlock.com/support.html">Support</a>
+      <a href="/about/">About</a>
+      <a href="mailto:vasili@syzygy-enterprises.com">Contact</a>
+      <a href="#top">Back to top</a>
+    </div>
+    <div>© 2026 Syzygy Enterprises, LLC</div>
+  </div>
+</footer>
+
+</body>
+</html>

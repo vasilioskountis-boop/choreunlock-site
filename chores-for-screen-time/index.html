@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Chores for Screen Time — Kids Earn Screen Time | ChoreUnlock</title>
+<meta name="description" content="Chores for screen time: kids earn screen time by doing chores. ChoreUnlock locks apps until chores are done, checks photo proof with AI, and unlocks them automatically." />
+<link rel="canonical" href="https://choreunlock.com/chores-for-screen-time/" />
+<meta property="og:title" content="Chores for screen time. Apps stay locked until the work is done." />
+<meta property="og:description" content="Kids earn screen time by doing chores. Photo proof is checked by AI, Apple Family Controls lock and unlock the apps, and XP buys minutes." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://choreunlock.com/chores-for-screen-time/" />
+<meta property="og:image" content="https://choreunlock.com/og-screentime.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Chores for screen time. Apps stay locked until the work is done." />
+<meta name="twitter:description" content="Kids earn screen time by doing chores. Photo proof, automatic lock and unlock, and XP that buys minutes." />
+<meta name="twitter:image" content="https://choreunlock.com/og-screentime.jpg" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1024 1024'%3E%3Crect width='1024' height='1024' rx='230' fill='%232563EB'/%3E%3Ccircle cx='512' cy='399' r='184' fill='white'/%3E%3Cpath d='M425 491 L599 491 L666 819 L358 819 Z' fill='white'/%3E%3C/svg%3E" />
+<style>
+  :root{
+    --indigo:#3730A3; --indigo-deep:#2A2580; --amber:#F59E0B; --amber-soft:#FEF3C7;
+    --ink:#111827; --muted:#6B7280; --line:#E5E7EB; --bg:#FFFFFF; --bg-soft:#F5F4FB;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+  .btn{display:inline-block;background:var(--indigo);color:#fff;font-weight:800;padding:14px 26px;border-radius:14px;font-size:16px;transition:transform .12s ease,box-shadow .12s ease;box-shadow:0 8px 24px rgba(55,48,163,.25)}
+  .btn:hover{transform:translateY(-1px);box-shadow:0 12px 30px rgba(55,48,163,.32)}
+  .btn.ghost{background:#fff;color:var(--indigo);border:1.5px solid var(--line);box-shadow:none}
+  .pill{display:inline-block;background:var(--amber-soft);color:#92400E;font-weight:800;font-size:12.5px;letter-spacing:.4px;padding:6px 12px;border-radius:999px;text-transform:uppercase}
+  .btn-store{display:inline-flex;align-items:center;gap:11px;background:#111;color:#fff;border-radius:14px;padding:11px 22px;box-shadow:0 8px 24px rgba(17,24,39,.3);transition:transform .12s ease,box-shadow .12s ease}
+  .btn-store:hover{transform:translateY(-1px);box-shadow:0 12px 30px rgba(17,24,39,.38)}
+  .btn-store svg{width:26px;height:26px;flex:none}
+  .btn-store .bs-txt{display:flex;flex-direction:column;line-height:1.15;text-align:left}
+  .btn-store .bs-small{font-size:11px;font-weight:700;opacity:.85;letter-spacing:.2px}
+  .btn-store .bs-big{font-size:18px;font-weight:900;letter-spacing:.2px}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:saturate(180%) blur(12px);border-bottom:1px solid var(--line)}
+  .nav-in{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;letter-spacing:-.3px}
+  .logo{width:34px;height:34px;border-radius:9px;overflow:hidden;display:block}
+  .nav-links{display:flex;align-items:center;gap:26px}
+  .nav-links a{font-weight:800;color:#111;font-size:15px}
+  .nav-links a:hover{color:#111;opacity:.7}
+  .btn-pop{background:var(--amber);color:#111;font-weight:900;letter-spacing:.3px;border:2.5px solid #111;box-shadow:4px 4px 0 #111;transition:transform .1s ease,box-shadow .1s ease;animation:popGlow 1.9s ease-in-out infinite}
+  .btn-pop:hover{color:#111;transform:translate(4px,4px);box-shadow:0 0 0 #111}
+  @keyframes popGlow{0%,100%{filter:drop-shadow(0 0 0 rgba(245,158,11,0))}50%{filter:drop-shadow(0 0 9px rgba(245,158,11,.8))}}
+  @media(prefers-reduced-motion:reduce){.btn-pop{animation:none}}
+  @media(max-width:720px){.nav-links a:not(.btn){display:none}}
+
+  .hero{background:radial-gradient(900px 720px at 88% -18%,rgba(245,158,11,.26) 0%,rgba(245,158,11,.07) 36%,rgba(245,158,11,0) 62%),radial-gradient(1200px 500px at 78% -10%,#EEF2FF 0%,#fff 60%);padding:70px 0 50px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+  .sub{font-size:19px;color:#374151;margin:20px 0 28px;max-width:520px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .cta-note{font-size:13.5px;color:var(--muted);margin-top:12px;font-weight:700}
+  @media(max-width:860px){.hero-grid{grid-template-columns:1fr;text-align:center}.sub{margin-left:auto;margin-right:auto}.cta-row{justify-content:center}}
+
+  h1.ransom-h1{display:flex;flex-direction:column;gap:10px;align-items:flex-start;letter-spacing:0}
+  .ransom{display:flex;flex-wrap:wrap;gap:9px}
+  .cut{display:inline-block;font-weight:900;padding:4px 15px;border-radius:6px;line-height:1.06;font-size:clamp(28px,5vw,50px);letter-spacing:-1px;box-shadow:3px 4px 0 rgba(17,24,39,.18)}
+  .c-indigo{background:var(--indigo);color:#fff;transform:rotate(-2deg)}
+  .c-amber{background:var(--amber);color:#3b2600;transform:rotate(2deg)}
+  .c-white{background:#fff;color:var(--indigo);border:3px solid var(--indigo);transform:rotate(1.5deg)}
+  @media(max-width:860px){h1.ransom-h1{align-items:center}.ransom{justify-content:center}}
+
+  .lock-stage{display:flex;justify-content:center}
+  .dev{--dw:min(350px,86vw);position:relative;width:var(--dw);height:calc(var(--dw)*2.0184);filter:drop-shadow(0 30px 60px rgba(17,24,39,.28))}
+  .dev .dframe{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+  .dev .screen{position:absolute;left:calc(var(--dw)*.0658);top:calc(var(--dw)*.0658);width:calc(var(--dw)*.8684);height:calc(var(--dw)*1.8868);background:#F5F4FB;border-radius:calc(var(--dw)*.147);overflow:hidden;display:flex;flex-direction:column}
+  .dstatus{display:flex;justify-content:space-between;align-items:center;min-height:calc(var(--dw)*.1);padding:calc(var(--dw)*.015) calc(var(--dw)*.075) 0;font-size:13.5px;font-weight:800;color:#111827}
+  .dstatus .dicons{display:flex;align-items:center;gap:5px}
+  .dstatus svg{display:block}
+  .dhome{flex:none;height:4px;width:36%;background:#111;opacity:.28;border-radius:99px;margin:6px auto 9px}
+  .lk-body{flex:1;display:flex;flex-direction:column;justify-content:center;padding:14px 18px;text-align:center}
+  .lk-shield{width:76px;height:76px;border-radius:24px;background:#EEF2FF;display:flex;align-items:center;justify-content:center;font-size:38px;margin:0 auto 14px;box-shadow:0 10px 24px rgba(55,48,163,.16)}
+  .lk-title{font-weight:900;font-size:17px;color:#111827;letter-spacing:-.2px}
+  .lk-sub{font-size:13px;color:#6B7280;font-weight:600;margin:6px 0 16px}
+  .lk-missions{background:#fff;border:1px solid #E5E7EB;border-radius:14px;padding:12px 14px;text-align:left;margin-bottom:14px}
+  .lk-missions .lm{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:#374151;padding:6px 0}
+  .lk-missions .lm+.lm{border-top:1px solid #F3F4F6}
+  .lk-missions .done{color:#16A34A;font-weight:900}
+  .lk-missions .todo{color:#B45309;font-weight:800;font-size:11.5px;background:#FEF3C7;padding:3px 8px;border-radius:999px}
+  .lk-cta{background:var(--indigo);color:#fff;font-weight:900;font-size:14px;border-radius:13px;padding:13px 10px}
+  .lk-note{font-size:11px;color:#9CA3AF;font-weight:700;margin-top:12px}
+
+  section{padding:64px 0}
+  .kicker{color:var(--indigo);font-weight:800;letter-spacing:.6px;text-transform:uppercase;font-size:13px;text-align:center}
+  h2{font-size:36px;font-weight:900;letter-spacing:-.8px;text-align:center;margin:8px auto 10px;max-width:760px}
+  .lead{text-align:center;color:var(--muted);font-size:17.5px;max-width:660px;margin:0 auto 40px}
+  @media(max-width:600px){h2{font-size:28px}}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .step{background:var(--bg-soft);border:1px solid var(--line);border-radius:20px;padding:24px}
+  .step .n{width:38px;height:38px;border-radius:11px;background:var(--indigo);color:#fff;display:grid;place-items:center;font-weight:900;font-size:17px;margin-bottom:14px}
+  .step h3{font-size:18px;font-weight:800;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:14.5px}
+  @media(max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+  .feat{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .card{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff}
+  .card .ic{font-size:28px}
+  .card h3{font-size:18px;font-weight:800;margin:12px 0 6px}
+  .card p{color:var(--muted);font-size:14.5px}
+  .card a{color:var(--indigo);font-weight:800}
+  @media(max-width:820px){.feat{grid-template-columns:1fr}}
+
+  .proof{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
+  @media(max-width:820px){.proof{grid-template-columns:1fr}}
+  .proof h2{text-align:left;margin-left:0}
+  .proof .lead{text-align:left;margin-left:0}
+  @media(max-width:820px){.proof h2,.proof .lead{text-align:center;margin-left:auto}}
+  .proof-list{list-style:none;margin:18px 0 0;padding:0}
+  .proof-list li{display:flex;gap:10px;padding:8px 0;font-size:15px;line-height:1.55;color:#374151}
+  .proof-list .m{color:#16A34A;font-weight:900;flex:none}
+  .choice-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px;box-shadow:0 14px 34px rgba(17,24,39,.09)}
+  .choice-card .q{font-weight:900;font-size:17px;margin-bottom:14px}
+  .choice-row{display:flex;justify-content:space-between;align-items:center;padding:11px 0;border-top:1px solid var(--line);font-size:14.5px;font-weight:700;color:#374151}
+  .choice-row .cost{font-weight:900;color:var(--indigo);white-space:nowrap}
+
+  .related{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:8px}
+  .related a{display:inline-flex;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 16px;font-weight:800;font-size:14px;color:var(--indigo)}
+
+  .faq-list{max-width:760px;margin:34px auto 0;text-align:left}
+  .faq-list details{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:12px;box-shadow:0 6px 20px rgba(17,24,39,.05)}
+  .faq-list summary{list-style:none;cursor:pointer;padding:18px 22px;font-weight:800;font-size:17px;color:#0D1B3D;display:flex;justify-content:space-between;align-items:center;gap:14px}
+  .faq-list summary::-webkit-details-marker{display:none}
+  .faq-list summary::after{content:'+';font-size:26px;font-weight:700;color:var(--indigo);line-height:1}
+  .faq-list details[open] summary::after{content:'\2013'}
+  .faq-list .fa{padding:0 22px 20px;color:#55627A;font-size:15.5px;line-height:1.6}
+  .faq-list .fa a{color:var(--indigo);font-weight:700}
+
+  footer{border-top:1px solid var(--line);padding:40px 0;color:var(--muted);font-size:14px}
+  .foot-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+  .foot-links{display:flex;gap:22px;flex-wrap:wrap}
+  .foot-links a:hover{color:var(--ink)}
+</style>
+<!-- Meta Pixel Code --><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '1955028289242444'); fbq('track', 'PageView');</script><noscript> <img height="1" width="1" src="https://www.facebook.com/tr?id=1955028289242444&ev=PageView&noscript=1"/></noscript><!-- End Meta Pixel Code -->
+<!-- HeyCatch analytics -->
+<script type="module">
+  import { analytics } from 'https://esm.sh/@heycatch/sdk@0.8.6';
+  analytics.init({
+    projectKey: 'hck_pk_XJ1NCQcScLmeKcV20OR_03i6pJtmhoFy',
+    site: 'landing',
+    requestBatching: false,
+    install: { framework: 'web', agent: 'other' },
+  });
+</script>
+<!-- End HeyCatch analytics -->
+<style id="tap44">
+@media(max-width:760px){
+  a.brand,.nav a.brand,.foot-links a,footer a,.flinks a,.contact a,.crumb a,a.chip,.rate-strip,.soundcue,.f-links a,.tw-foot a,a.btn,.cta,.related a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+  a.brand img,.brand img{flex:none}
+  .foot-links{gap:0 22px}
+  a[href^="mailto:"]{padding:12px 0;margin:-12px 0}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Chores for Screen Time",
+  "url": "https://choreunlock.com/chores-for-screen-time/",
+  "description": "Kids earn screen time by doing chores. ChoreUnlock locks apps until chores are done, checks photo proof with AI, and unlocks them automatically.",
+  "isPartOf": {"@type": "WebSite", "name": "ChoreUnlock", "url": "https://choreunlock.com/"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "ChoreUnlock", "item": "https://choreunlock.com/"},
+    {"@type": "ListItem", "position": 2, "name": "Chores for screen time", "item": "https://choreunlock.com/chores-for-screen-time/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do kids earn screen time by doing chores?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "You assign the chores. Your child finishes them and sends proof. Once the work is approved, the apps unlock. On Premium, finished chores also earn XP, and XP buys screen-time minutes on a countdown."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can ChoreUnlock lock apps until chores are done?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. ChoreUnlock uses Apple's Family Controls at the system level on iPhone and iPad. The apps you choose stay shielded until the chores are approved, then they unlock automatically on Premium."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does photo verification work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For photo-worthy chores, your child snaps a picture of the finished work. If you opt in, AI checks the photo against the chore. You can still approve or decline from your own phone."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens after the chores are approved?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On Premium the apps unlock by themselves. You can also run a meter: earned XP buys minutes, a countdown runs, and the apps lock again when time is up."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this only for iPhone and iPad?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. ChoreUnlock runs on iOS and iPadOS 16.4 or later, using Apple's Family Controls. Android is not supported yet."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div style="background:linear-gradient(90deg,#312A8E,#3730A3 50%,#312A8E);text-align:center;padding:10px 14px">
+  <span style="color:#C7D2FE;font-size:13.5px;font-weight:800;letter-spacing:.3px">Kids <span style="color:#FFC94D">earn screen time by doing chores</span>. The apps stay locked until the work is done.</span>
+</div>
+
+<nav>
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img class="logo" src="/appicon.png" alt="ChoreUnlock app icon" width="34" height="34"> ChoreUnlock</a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="#how">How it works</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-pop" href="https://apps.apple.com/app/id6798913558">Download free</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1 class="ransom-h1">
+        <span class="ransom"><span class="cut c-indigo">CHORES</span><span class="cut c-amber">FOR</span></span>
+        <span class="ransom"><span class="cut c-white">SCREEN TIME.</span></span>
+      </h1>
+      <p class="sub">Kids earn screen time by doing chores. ChoreUnlock locks their apps until the chore is done, then unlocks them. Photo proof can be checked by AI. Apple Family Controls handle the lock. XP turns finished work into minutes.</p>
+      <div class="cta-row">
+        <a class="btn-store" href="https://apps.apple.com/app/id6798913558" aria-label="Download ChoreUnlock on the App Store">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+          <span class="bs-txt"><span class="bs-small">Download on the</span><span class="bs-big">App Store</span></span>
+        </a>
+        <a class="btn ghost" href="#how">See how it works</a>
+      </div>
+      <p class="cta-note" style="line-height:2">✓ Lock apps until chores are done<br>✓ Photo proof, with optional AI check<br>✓ Automatic unlock on Premium</p>
+    </div>
+    <div class="lock-stage">
+      <div class="dev" aria-hidden="true">
+        <div class="screen">
+          <div class="dstatus">
+            <span>9:41</span>
+            <span class="dicons">
+              <svg width="17" height="11" viewBox="0 0 17 11" fill="#111827"><rect x="0" y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" y="0" width="3" height="11" rx="1"/></svg>
+              <svg width="16" height="12" viewBox="0 0 16 12" fill="none" stroke="#111827" stroke-width="1.7" stroke-linecap="round"><path d="M1.5 4.2a9.4 9.4 0 0 1 13 0"/><path d="M4 6.9a5.7 5.7 0 0 1 8 0"/><path d="M6.5 9.5a2.3 2.3 0 0 1 3 0"/></svg>
+              <svg width="25" height="12" viewBox="0 0 25 12"><rect x=".5" y=".5" width="21" height="11" rx="3.5" fill="none" stroke="#111827" opacity=".4"/><rect x="2" y="2" width="15" height="8" rx="2" fill="#111827"/><path d="M23 4v4a2.2 2.2 0 0 0 0-4Z" fill="#111827" opacity=".4"/></svg>
+            </span>
+          </div>
+          <div class="lk-body">
+            <div class="lk-shield">🔒</div>
+            <div class="lk-title">Locked until today's chores are done</div>
+            <div class="lk-sub">Finish the missions. Then the apps unlock.</div>
+            <div class="lk-missions">
+              <div class="lm"><span>🛏 Make the bed</span><span class="done">✓ Done</span></div>
+              <div class="lm"><span>📸 Photo proof</span><span class="todo">TO DO</span></div>
+              <div class="lm"><span>🧹 Tidy the playroom</span><span class="todo">TO DO</span></div>
+            </div>
+            <div class="lk-cta">See my missions</div>
+            <div class="lk-note">The apps unlock on their own when the chores are approved.</div>
+          </div>
+          <div class="dhome"></div>
+        </div>
+        <img class="dframe" src="/reading/iphone-frame.png" alt="">
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="how" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2>Earn screen time by doing chores.</h2>
+    <p class="lead">The deal is visible to your child: finish the work, prove it, and the apps come back. You are still the parent. The lock does the enforcing.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="n">1</div>
+        <h3>Assign the chores</h3>
+        <p>Pick the missions for the day. Make the bed, finish homework, tidy a room — whatever your family actually needs done.</p>
+      </div>
+      <div class="step">
+        <div class="n">2</div>
+        <h3>Apps stay locked</h3>
+        <p>Games, video, and social apps stay shielded until the chores are done. The lock uses Apple Family Controls, at the system level.</p>
+      </div>
+      <div class="step">
+        <div class="n">3</div>
+        <h3>Photo proof, checked by AI</h3>
+        <p>Your child snaps a photo of the finished chore. If you opt in, AI checks that the work looks done, so “I did it” is not enough.</p>
+      </div>
+      <div class="step">
+        <div class="n">4</div>
+        <h3>Unlock, or spend XP</h3>
+        <p>Approved chores unlock the apps. On Premium, chores also earn XP, and XP buys screen-time minutes on a countdown.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-soft)">
+  <div class="wrap">
+    <p class="kicker">The three pieces</p>
+    <h2>Proof, lock, and minutes — working together.</h2>
+    <p class="lead">A chore chart can remind. This system checks the work, holds the apps, and pays out the screen time.</p>
+    <div class="feat">
+      <div class="card">
+        <div class="ic">📸</div>
+        <h3>Photo verification checked by AI</h3>
+        <p>Kids photograph the finished chore. AI can pre-check the photo or, if you elect it, clear the chore when the picture matches. You can still approve from your phone.</p>
+      </div>
+      <div class="card">
+        <div class="ic">🔒</div>
+        <h3>Automatic Apple Family Controls</h3>
+        <p>The apps lock and unlock through Apple’s own Family Controls. On Premium that happens automatically. Read how <a href="/auto-lock/">Auto-Lock</a> works.</p>
+      </div>
+      <div class="card">
+        <div class="ic">⚡</div>
+        <h3>XP earning minutes</h3>
+        <p>Finished chores earn XP. XP buys screen-time minutes. When the countdown hits zero, the apps lock again. See <a href="/screen-time/">how earning screen time works</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:#fff">
+  <div class="wrap proof">
+    <div>
+      <span class="pill">Why chores beat a timer</span>
+      <h2>Screen time becomes something they earn.</h2>
+      <p class="lead">A daily limit still starts with free minutes. Chores for screen time start with the work. The iPad is the reward, not the default.</p>
+      <ul class="proof-list">
+        <li><span class="m">✓</span><span><b>The apps wait on the chores.</b> Until the work is approved, the fun apps stay locked.</span></li>
+        <li><span class="m">✓</span><span><b>Proof replaces the argument.</b> A photo, checked by AI if you want, is harder to fake than a promise.</span></li>
+        <li><span class="m">✓</span><span><b>Unlocking is automatic.</b> You are not standing over Settings. Approval lifts the shield.</span></li>
+        <li><span class="m">✓</span><span><b>Minutes can be metered.</b> XP lets your child choose how to spend what they earned.</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="choice-card">
+        <div class="q">Today’s loop</div>
+        <div class="choice-row"><span>Make the bed + photo</span><span class="cost">Earns XP</span></div>
+        <div class="choice-row"><span>AI checks the photo</span><span class="cost">Pass / retry</span></div>
+        <div class="choice-row"><span>Apps unlock</span><span class="cost">Automatic</span></div>
+        <div class="choice-row" style="border-top:2px solid var(--ink)"><span><b>Or buy 30 minutes</b></span><span class="cost">Spend XP</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--bg-soft)">
+  <div class="wrap">
+    <p class="kicker">Keep exploring</p>
+    <h2>The rest of the system</h2>
+    <p class="lead">Start from the homepage, then read how screen time is earned and how the lock runs itself.</p>
+    <div class="related">
+      <a href="/">ChoreUnlock home</a>
+      <a href="/screen-time/">Earn screen time</a>
+      <a href="/auto-lock/">Auto-Lock</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:#fff">
+  <div class="wrap">
+    <p class="kicker">FAQ</p>
+    <h2>Questions parents ask</h2>
+    <div class="faq-list">
+      <details open>
+        <summary>How do kids earn screen time by doing chores?</summary>
+        <div class="fa">You assign the chores. Your child finishes them and sends proof. Once the work is approved, the apps unlock. On Premium, finished chores also earn XP, and XP buys screen-time minutes on a countdown.</div>
+      </details>
+      <details>
+        <summary>Can ChoreUnlock lock apps until chores are done?</summary>
+        <div class="fa">Yes. ChoreUnlock uses Apple's Family Controls at the system level on iPhone and iPad. The apps you choose stay shielded until the chores are approved, then they unlock automatically on Premium. See <a href="/auto-lock/">Auto-Lock</a>.</div>
+      </details>
+      <details>
+        <summary>How does photo verification work?</summary>
+        <div class="fa">For photo-worthy chores, your child snaps a picture of the finished work. If you opt in, AI checks the photo against the chore. You can still approve or decline from your own phone.</div>
+      </details>
+      <details>
+        <summary>What happens after the chores are approved?</summary>
+        <div class="fa">On Premium the apps unlock by themselves. You can also run a meter: earned XP buys minutes, a countdown runs, and the apps lock again when time is up. See <a href="/screen-time/">earn screen time</a>.</div>
+      </details>
+      <details>
+        <summary>Is this only for iPhone and iPad?</summary>
+        <div class="fa">Yes. ChoreUnlock runs on iOS and iPadOS 16.4 or later, using Apple's Family Controls. Android is not supported yet. Learn more on the <a href="/">homepage</a>.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section style="background:#3730A3;padding:44px 0">
+  <div class="wrap" style="text-align:center">
+    <p style="color:#fff;font-weight:900;font-size:clamp(21px,3.4vw,30px);letter-spacing:-.3px;margin:0 0 6px">Tonight, screen time is earned.</p>
+    <p style="color:#C7D2FE;font-size:15px;margin:0 0 16px">Set the chores once. The lock and the unlock run themselves from tomorrow morning.</p>
+    <a class="btn-store" href="https://apps.apple.com/app/id6798913558" aria-label="Download ChoreUnlock on the App Store">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
+      <span class="bs-txt"><span class="bs-small">Download on the</span><span class="bs-big">App Store</span></span>
+    </a>
+    <p style="color:#C7D2FE;font-size:13.5px;margin-top:12px">Free for one child · every Premium feature free for 7 days · cancel in seconds</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="brand"><img class="logo" src="/appicon.png" alt="ChoreUnlock app icon" width="34" height="34"> ChoreUnlock</div>
+    <div class="foot-links">
+      <a href="/">Home</a>
+      <a href="/books/">The books</a>
+      <a href="/reading/">Reading Library</a>
+      <a href="/screen-time/">Earn screen time</a>
+      <a href="/allowance/">Allowance</a>
+      <a href="/auto-lock/">Auto-Lock</a>
+      <a href="https://choreunlock.com/privacy.html">Privacy</a>
+      <a href="https://choreunlock.com/terms.html">Terms</a>
+      <a href="https://choreunlock.com/support.html">Support</a>
+      <a href="/about/">About</a>
+      <a href="mailto:vasili@syzygy-enterprises.com">Contact</a>
+      <a href="#top">Back to top</a>
+    </div>
+    <div>© 2026 Syzygy Enterprises, LLC</div>
+  </div>
+</footer>
+
+</body>
+</html>
