@@ -21,6 +21,9 @@ def lastmod(path):
 pages = [("/", "index.html"), ("/about/", "about/index.html"),
          ("/reading/", "reading/index.html"), ("/screen-time/", "screen-time/index.html"),
          ("/allowance/", "allowance/index.html"), ("/auto-lock/", "auto-lock/index.html"),
+         ("/chores-for-screen-time/", "chores-for-screen-time/index.html"),
+         ("/chore-chart-alternative/", "chore-chart-alternative/index.html"),
+         ("/vs/parental-control-apps/", "vs/parental-control-apps/index.html"),
          ("/books/", "books/index.html")]
 books = sorted(p.parent.name for p in (ROOT / "books").glob("*/index.html"))
 pages += [(f"/books/{b}/", f"books/{b}/index.html") for b in books]
