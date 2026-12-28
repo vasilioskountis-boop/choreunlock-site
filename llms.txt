@@ -19,4 +19,4 @@
 - [The books](https://choreunlock.com/books/): Index of the free classic books in the ChoreUnlock Family Library.
 - [Support](https://choreunlock.com/support.html): Help and contact details.
 - [Privacy](https://choreunlock.com/privacy.html) and [Terms](https://choreunlock.com/terms.html)
-- [ChoreUnlock on the App Store](https://apps.apple.com/us/app/choreunlock-chores-rewards/id6798913558): Download and App Store reviews.
+- [ChoreUnlock on the App Store](https://apps.apple.com/app/id6798913558): Download and App Store reviews.
